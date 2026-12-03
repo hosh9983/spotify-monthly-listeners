@@ -1,6 +1,6 @@
 # Spotify monthly listeners leaderboard
 
-The 8 artists with the most Spotify monthly listeners on **2026-12-02** (UTC), out of the 8 artists in [`artists.txt`](artists.txt). Updated once a day.
+The 8 artists with the most Spotify monthly listeners on **2026-12-03** (UTC), out of the 8 artists in [`artists.txt`](artists.txt). Updated once a day.
 
 Changes compare an artist's monthly listeners with the same artist's value 1 and 7 days earlier; — means there is no earlier value yet. World rank is Spotify's own global rank, which Spotify shows only for its most-listened artists (— for the others).
 
@@ -8,14 +8,14 @@ Changes compare an artist's monthly listeners with the same artist's value 1 and
 
 | # | Artist | Monthly listeners | 1-day change | 7-day change | Followers | World rank |
 |--:|:--|--:|--:|--:|--:|--:|
-| 1 | [I.N](https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc) | 1,587,238 | +39,520 (+2.55%) | +390,067 (+32.58%) | 1,601,058 | — |
-| 2 | [Felix](https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W) | 1,397,176 | -1,075 (-0.08%) | -3,707 (-0.26%) | 1,655,706 | — |
-| 3 | [HAN](https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F) | 1,197,980 | +3,562 (+0.30%) | +27,214 (+2.32%) | 1,558,303 | — |
-| 4 | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | 925,777 | +3,037 (+0.33%) | +15,799 (+1.74%) | 1,690,163 | — |
-| 5 | [Seungmin](https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf) | 857,778 | +599 (+0.07%) | +7,806 (+0.92%) | 1,911,373 | — |
-| 6 | [Bang Chan](https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ) | 765,797 | +3,351 (+0.44%) | +9,086 (+1.20%) | 726,170 | — |
-| 7 | [Changbin](https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw) | 526,047 | +529 (+0.10%) | -1,431 (-0.27%) | 1,694,179 | — |
-| 8 | [Lee Know](https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn) | 504,821 | +1,454 (+0.29%) | +14,690 (+3.00%) | 1,530,393 | — |
+| 1 | [I.N](https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc) | 1,624,615 | +37,377 (+2.35%) | +344,483 (+26.91%) | 1,605,650 | — |
+| 2 | [Felix](https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W) | 1,397,664 | +488 (+0.03%) | -3,503 (-0.25%) | 1,661,231 | — |
+| 3 | [HAN](https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F) | 1,201,591 | +3,611 (+0.30%) | +27,422 (+2.34%) | 1,563,173 | — |
+| 4 | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | 928,473 | +2,696 (+0.29%) | +20,697 (+2.28%) | 1,691,347 | — |
+| 5 | [Seungmin](https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf) | 866,749 | +8,971 (+1.05%) | +13,875 (+1.63%) | 1,915,293 | — |
+| 6 | [Bang Chan](https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ) | 769,012 | +3,215 (+0.42%) | +12,801 (+1.69%) | 727,905 | — |
+| 7 | [Changbin](https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw) | 527,185 | +1,138 (+0.22%) | +1,718 (+0.33%) | 1,697,478 | — |
+| 8 | [Lee Know](https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn) | 507,477 | +2,656 (+0.53%) | +15,783 (+3.21%) | 1,534,112 | — |
 
 ## Most listeners gained in 7 days
 
@@ -23,12 +23,13 @@ Among all 8 tracked artists.
 
 | # | Artist | Change | Monthly listeners |
 |--:|:--|--:|--:|
-| 1 | [I.N](https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc) | +390,067 (+32.58%) | 1,587,238 |
-| 2 | [HAN](https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F) | +27,214 (+2.32%) | 1,197,980 |
-| 3 | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | +15,799 (+1.74%) | 925,777 |
-| 4 | [Lee Know](https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn) | +14,690 (+3.00%) | 504,821 |
-| 5 | [Bang Chan](https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ) | +9,086 (+1.20%) | 765,797 |
-| 6 | [Seungmin](https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf) | +7,806 (+0.92%) | 857,778 |
+| 1 | [I.N](https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc) | +344,483 (+26.91%) | 1,624,615 |
+| 2 | [HAN](https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F) | +27,422 (+2.34%) | 1,201,591 |
+| 3 | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | +20,697 (+2.28%) | 928,473 |
+| 4 | [Lee Know](https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn) | +15,783 (+3.21%) | 507,477 |
+| 5 | [Seungmin](https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf) | +13,875 (+1.63%) | 866,749 |
+| 6 | [Bang Chan](https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ) | +12,801 (+1.69%) | 769,012 |
+| 7 | [Changbin](https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw) | +1,718 (+0.33%) | 527,185 |
 
 ## Most listeners lost in 7 days
 
@@ -36,8 +37,7 @@ Among all 8 tracked artists.
 
 | # | Artist | Change | Monthly listeners |
 |--:|:--|--:|--:|
-| 1 | [Felix](https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W) | -3,707 (-0.26%) | 1,397,176 |
-| 2 | [Changbin](https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw) | -1,431 (-0.27%) | 526,047 |
+| 1 | [Felix](https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W) | -3,503 (-0.25%) | 1,397,664 |
 
 ## Data
 
