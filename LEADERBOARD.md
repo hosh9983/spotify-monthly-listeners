@@ -8,14 +8,14 @@ Changes compare an artist's monthly listeners with the same artist's value 1 and
 
 | # | Artist | Monthly listeners | 1-day change | 7-day change | Followers | World rank |
 |--:|:--|--:|--:|--:|--:|--:|
-| 1 | [I.N](https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc) | 1,847,122 | +5,448 (+0.30%) | +43,608 (+2.42%) | 1,649,563 | — |
-| 2 | [Felix](https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W) | 1,403,761 | -307 (-0.02%) | -6,721 (-0.48%) | 1,720,267 | — |
-| 3 | [HAN](https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F) | 1,222,281 | +637 (+0.05%) | -5,823 (-0.47%) | 1,611,899 | — |
-| 4 | [Seungmin](https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf) | 984,778 | +9,566 (+0.98%) | +67,371 (+7.34%) | 1,956,581 | — |
-| 5 | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | 940,907 | -398 (-0.04%) | -5,956 (-0.63%) | 1,710,294 | — |
-| 6 | [Bang Chan](https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ) | 769,202 | -2,487 (-0.32%) | -10,616 (-1.36%) | 748,030 | — |
-| 7 | [Changbin](https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw) | 518,285 | -2,420 (-0.46%) | -13,182 (-2.48%) | 1,731,429 | — |
-| 8 | [Lee Know](https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn) | 504,987 | -625 (-0.12%) | -6,542 (-1.28%) | 1,571,966 | — |
+| 1 | [I.N](https://open.spotify.com/artist/1odvXbzhdzNajv6un9x5Mc) | 1,847,122 | +5,448 (+0.30%) | +43,608 (+2.42%) | 1,652,221 | — |
+| 2 | [Felix](https://open.spotify.com/artist/4UIOuc84ExWojcUzFGtb8W) | 1,403,761 | -307 (-0.02%) | -6,721 (-0.48%) | 1,724,023 | — |
+| 3 | [HAN](https://open.spotify.com/artist/46YvTuKiPBUu5KP9818J2F) | 1,222,281 | +637 (+0.05%) | -5,823 (-0.47%) | 1,614,896 | — |
+| 4 | [Seungmin](https://open.spotify.com/artist/2nTtulf6WM0raQcIbzYJuf) | 984,778 | +9,566 (+0.98%) | +67,371 (+7.34%) | 1,959,086 | — |
+| 5 | [Hyunjin](https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg) | 940,907 | -398 (-0.04%) | -5,956 (-0.63%) | 1,711,618 | — |
+| 6 | [Bang Chan](https://open.spotify.com/artist/5jRUIqBSxmsBPNiEwKUjgZ) | 769,202 | -2,487 (-0.32%) | -10,616 (-1.36%) | 749,357 | — |
+| 7 | [Changbin](https://open.spotify.com/artist/3XSid6KaiKoMAVZs2ug3yw) | 518,285 | -2,420 (-0.46%) | -13,182 (-2.48%) | 1,733,445 | — |
+| 8 | [Lee Know](https://open.spotify.com/artist/04jivE3Ek7Xu8WSGVmEqUn) | 504,987 | -625 (-0.12%) | -6,542 (-1.28%) | 1,574,445 | — |
 
 ## Most listeners gained in 7 days
 
